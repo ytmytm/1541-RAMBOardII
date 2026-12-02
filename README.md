@@ -320,3 +320,9 @@ A 1541 would be a very different product if the designers would provide at least
 - parallel connection (DolphinDOS)
 
 A stock 1571 in tandem with C128 was a completely different experience.
+
+## Related projects
+
+- [1551-RAMBOard (First Bank)](https://github.com/ytmytm/1551-RAMBOard)
+- [1571 Track Cache ROM](https://github.com/ytmytm/1571-TrackCacheROM)
+- [1581-RAMBOard (First Bank)](https://github.com/ytmytm/1581-RAMBOard)
